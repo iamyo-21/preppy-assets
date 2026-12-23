@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preppy – AI Agent for Career</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; font-family: 'Prompt', Tahoma, sans-serif; background: #FFFEFB; color: #2B2B2B; }
+  main { max-width: 640px; margin: 0 auto; padding: 56px 24px 120px; }
+  h1 { font-size: 44px; font-weight: 600; margin: 0; }
+  .sub { color: #B85F00; font-weight: 400; font-size: 20px; margin: 6px 0 24px; }
+  p, li { font-size: 17px; line-height: 1.7; font-weight: 300; }
+  .card { background: #FFF4E5; border-radius: 16px; padding: 20px 24px; margin-top: 24px; }
+  .card b { font-weight: 600; }
+  footer { margin-top: 40px; font-size: 14px; color: #6B6B6B; }
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; height: 10px; background: #F7A23B; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Preppy</h1>
+  <p class="sub">AI Agent for Career</p>
+  <p>ผู้ช่วยหางาน ตั้งแต่เรซูเม่จนถึงวันสัมภาษณ์ กดปุ่มแชทมุมขวาล่างเพื่อเริ่มคุยได้เลย</p>
+  <div class="card">
+    <p style="margin:0">ลองพิมพ์:</p>
+    <ul style="margin:6px 0 0; padding-left: 20px;">
+      <li><b>เมนู</b> ดูบริการทั้งหมด</li>
+      <li><b>ตัวอย่างเรซูเม่</b> ดูเรซูเม่ตัวอย่าง</li>
+      <li><b>จดการสมัคร</b> บันทึกบริษัทที่สมัคร</li>
+      <li><b>ให้คะแนนบอท</b> ให้คะแนนและคำติชม</li>
+    </ul>
+  </div>
+  <footer>Week 1 Self Learning · Botnoi Trainee 2026</footer>
+</main>
+<div class="bar"></div>
+
+<div id="bn-root"></div>
+<script>window.onload = function() { BN.init({ version: '1.0' }) }</script>
+<script>
+  (function(d, s, id) {
+    var js, bjs = d.getElementsByTagName(s)[0];
+    if (d.getElementById(id)) return;
+    js = d.createElement(s); js.id = id;
+    js.src = 'https://console.botnoi.ai/customerchat/index.js';
+    bjs.parentNode.insertBefore(js, bjs);
+  }(document, 'script', 'bn-jssdk'));
+</script>
+
+<div class="bn-customerchat"
+  bot_id="6b2390de357774277d39d81c">
+</div>
+</body>
+</html>
